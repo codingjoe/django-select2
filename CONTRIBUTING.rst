@@ -25,9 +25,9 @@ compiled via:
 
    uv run sphinx-build -W -b doctest -b html docs docs/_build/html
 
-Bug reports welcome, even more so if they include a correct patch. Much
-more so if you start your patch by adding a failing unit test, and
-correct the code until zero unit tests fail.
+Bug reports welcome, even more so if they include a patch that fixes
+the bug. Much more so if you start your patch by adding a failing unit
+test, and fix the code until all unit tests pass.
 
 The list of supported Django and Python version can be found in the CI
 suite setup. Please make sure to verify that none of the linters or

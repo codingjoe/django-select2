@@ -106,7 +106,7 @@ Next, add the cache configuration to your ``settings.py`` as follows:
    A custom timeout for your cache backend, will serve as an indirect
    session limit. Auto select fields will stop working after, once the
    cache has expired. It's recommended to use a dedicated cache database
-   with an adequate cache replacement policy such as LRU, FILO, etc.
+   with a cache replacement policy such as LRU, FILO, etc.
 
 ***********************
  External Dependencies
@@ -122,7 +122,7 @@ Next, add the cache configuration to your ``settings.py`` as follows:
 Here is a quick example to get you started:
 
 First make sure you followed the installation instructions above. Once
-everything is setup, let's start with a simple example.
+installation is complete, let's start with a simple example.
 
 We have the following model:
 
