@@ -122,7 +122,7 @@ Next, add the cache configuration to your ``settings.py`` as follows:
 Here is a quick example to get you started:
 
 First make sure you followed the installation instructions above. Once
-that is set up, let's start with a simple example.
+installation is complete, let's start with a simple example.
 
 We have the following model:
 
